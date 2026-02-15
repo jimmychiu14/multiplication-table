@@ -1,0 +1,98 @@
+@page "/"
+
+<PageTitle>九九乘法表</PageTitle>
+
+<h1>九九乘法表</h1>
+
+<div class="table-container">
+    <table class="multiplication-table">
+        <thead>
+            <tr>
+                <th></th>
+                @for (int i = 1; i <= 9; i++)
+                {
+                    <th>@i</th>
+                }
+            </tr>
+        </thead>
+        <tbody>
+            @for (int row = 1; row <= 9; row++)
+            {
+                <tr>
+                    <th>@row</th>
+                    @for (int col = 1; col <= 9; col++)
+                    {
+                        <td>@(row * col)</td>
+                    }
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+<style>
+    body {
+        font-family: 'Segoe UI', Arial, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        margin: 0;
+        padding: 20px;
+    }
+    
+    h1 {
+        text-align: center;
+        color: white;
+        font-size: 2.5rem;
+        margin-bottom: 30px;
+        text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+    }
+    
+    .table-container {
+        display: flex;
+        justify-content: center;
+    }
+    
+    .multiplication-table {
+        border-collapse: separate;
+        border-spacing: 4px;
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+    }
+    
+    .multiplication-table th,
+    .multiplication-table td {
+        width: 60px;
+        height: 45px;
+        text-align: center;
+        font-size: 1.1rem;
+    }
+    
+    .multiplication-table thead th {
+        background: #4CAF50;
+        color: white;
+        font-weight: bold;
+    }
+    
+    .multiplication-table tbody th {
+        background: #2196F3;
+        color: white;
+        font-weight: bold;
+    }
+    
+    .multiplication-table td {
+        background: #f5f5f5;
+        transition: all 0.2s ease;
+    }
+    
+    .multiplication-table td:hover {
+        background: #FFD700;
+        transform: scale(1.1);
+        font-weight: bold;
+    }
+    
+    .multiplication-table tr:nth-child(odd) td {
+        background: #fafafa;
+    }
+</style>

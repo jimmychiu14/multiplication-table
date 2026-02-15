@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "7z0j8CRyheY=",
+  "success": true,
+  "projectFilePath": "/home/jimmyc/.openclaw/workspace/multiplication-table/MultiplicationTable.csproj",
+  "expectedPackageFiles": [
+    "/home/jimmyc/.nuget/packages/microsoft.aspnetcore.app.internal.assets/10.0.1/microsoft.aspnetcore.app.internal.assets.10.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}
